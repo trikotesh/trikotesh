@@ -6,21 +6,23 @@
 
 Hi, I'm **Trikotesh Sirasani**, an embedded software and firmware engineer with experience in microcontroller firmware and Embedded Linux.
 
-**Focus:** Firmware & real-time systems · Embedded Linux · Debugging & validation
+| **01 / FIRMWARE** | **02 / SYSTEMS** | **03 / VALIDATION** |
+| :--- | :--- | :--- |
+| `Embedded C` · `STM32` · `FreeRTOS` | `Embedded Linux` · `POSIX` · `TCP/IP` | `GDB` · `JTAG` · `HIL` |
 
 ## Explore skills
 
 Select a section to explore.
 
-<details><summary>Firmware & real-time</summary>Embedded C, PIC, MSP430, STM32 Cortex-M, FreeRTOS, peripheral drivers, board bring-up, hardware-software integration, and fault handling.</details>
+<details><summary>01 / Firmware & real-time</summary>Embedded C, PIC, MSP430, STM32 Cortex-M, FreeRTOS, peripheral drivers, board bring-up, hardware-software integration, and fault handling.</details>
 
-<details><summary>Embedded Linux & security</summary>Multithreaded applications, POSIX and inter-process communication, TCP/IP client-server systems, ARM TrustZone, and familiarity with Yocto, BitBake, BSP concepts, and bootloader integration.</details>
+<details><summary>02 / Embedded Linux & security</summary>Multithreaded applications, POSIX and inter-process communication, TCP/IP client-server systems, ARM TrustZone, and familiarity with Yocto, BitBake, BSP concepts, and bootloader integration.</details>
 
-<details><summary>Debugging & validation</summary>GDB, JTAG, ST-Link, OpenOCD, QEMU, Valgrind, oscilloscopes, and logic analyzers; unit, integration, functional, regression, MIL, SIL, and HIL testing.</details>
+<details><summary>03 / Debugging & validation</summary>GDB, JTAG, ST-Link, OpenOCD, QEMU, Valgrind, oscilloscopes, and logic analyzers; unit, integration, functional, regression, MIL, SIL, and HIL testing.</details>
 
-<details><summary>Interfaces</summary>UART, SPI, I2C, CAN, LIN, UDS, RS-232, RS-485, TCP/IP, and UDP.</details>
+<details><summary>04 / Interfaces</summary>UART, SPI, I2C, CAN, LIN, UDS, RS-232, RS-485, TCP/IP, and UDP.</details>
 
-<details><summary>Build & development workflow</summary>GCC, Make, CMake, cross-compilation, Git-based development, code reviews, and defect tracking.</details>
+<details><summary>05 / Build & development workflow</summary>GCC, Make, CMake, cross-compilation, Git-based development, code reviews, and defect tracking.</details>
 
 ## Connect
 
