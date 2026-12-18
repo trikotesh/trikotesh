@@ -1,4 +1,4 @@
-<img src="./banner.svg" alt="Trikotesh Sirasani — Embedded Software Engineer" width="100%">
+<img src="https://raw.githubusercontent.com/trikotesh/trikotesh/main/banner.svg" alt="Trikotesh Sirasani — Embedded Software Engineer" width="100%">
 
 [About](#about) &nbsp; · &nbsp; [Toolbox](#toolbox) &nbsp; · &nbsp; [Connect](#connect)
 
