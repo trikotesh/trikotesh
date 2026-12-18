@@ -4,13 +4,15 @@
 
 ## About
 
-Hi, I'm **Trikotesh Sirasani**, an embedded software engineer at Eaton. My experience spans Embedded C firmware and Embedded Linux systems for real-time monitoring, protection, and control.
+Hi, I'm **Trikotesh Sirasani**, an embedded software and firmware engineer with experience in microcontroller firmware and Embedded Linux.
 
-At Samsung Semiconductor, I developed firmware for a multi-MCU power-conversion and battery-management controller using Microchip PIC, TI MSP430, and STM32 Cortex-M devices. My work included peripheral drivers, FreeRTOS tasks, board bring-up, hardware-software integration, fault handling, and bench-level debugging.
+**Firmware & real-time:** Embedded C, PIC, MSP430, STM32 Cortex-M, FreeRTOS, peripheral drivers, board bring-up, hardware-software integration, and fault handling.
 
-I've also developed multithreaded Embedded Linux applications and platform software for ARM-based systems, including TCP/IP client-server and ARM TrustZone applications. My experience spans requirements and architecture, implementation, testing, release, and production support.
+**Embedded Linux & security:** Multithreaded applications, POSIX and inter-process communication, TCP/IP client-server systems, ARM TrustZone, and familiarity with Yocto, BitBake, BSP concepts, and bootloader integration.
 
-I use tools including GCC, GDB, JTAG, ST-Link, OpenOCD, oscilloscopes, and logic analyzers, and have experience with unit, integration, functional, regression, MIL, SIL, and HIL testing.
+**Debugging & validation:** GCC, Make, CMake, GDB, JTAG, ST-Link, OpenOCD, QEMU, Valgrind, oscilloscopes, and logic analyzers; unit, integration, functional, regression, MIL, SIL, and HIL testing.
+
+**Interfaces:** UART, SPI, I2C, CAN, LIN, UDS, RS-232, RS-485, TCP/IP, and UDP.
 
 ## Toolbox
 
