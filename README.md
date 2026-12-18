@@ -1,16 +1,19 @@
-## Hi there 👋
+<img src="./banner.svg" alt="Trikotesh Sirasani — Embedded Software Engineer" width="100%">
 
-<!--
-**trikotesh/trikotesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[About](#about) &nbsp; · &nbsp; [Toolbox](#toolbox) &nbsp; · &nbsp; [Connect](#connect)
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hi, I'm **Trikotesh Sirasani**, an embedded software engineer with experience in build systems, cross-compilation and Git-based development. My work spans the tools and workflows that support software development, from building and reviewing code to tracking defects.
+
+## Toolbox
+
+`GCC` &nbsp; `Make` &nbsp; `CMake` &nbsp; `Cross-compilation` &nbsp; `Git`
+
+<details><summary>Build systems & cross-compilation</summary>Experience with GCC, Make and CMake, including cross-compilation workflows.</details>
+
+<details><summary>Development workflow & quality</summary>Git-based development, code reviews and defect tracking are part of my experience.</details>
+
+## Connect
+
+[LinkedIn ↗](https://www.linkedin.com/in/trikotesh)
